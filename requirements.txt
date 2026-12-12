@@ -1,0 +1,2 @@
+# arcpy is installed with ArcGIS Pro / ArcGIS Desktop (not available on PyPI).
+# arcpy viene con ArcGIS Pro / ArcGIS Desktop (no se instala con pip).
