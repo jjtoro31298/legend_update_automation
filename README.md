@@ -21,8 +21,7 @@ Writing those descriptions by hand for thousands of polygons is slow and inconsi
 
 ### Repository structure
 ```
-├── src/
-│   └── Actualizar_leyenda_ArcGIS_Pro.py   # ArcGIS Pro script tool
+├── Actualizar_leyenda_ArcGIS_Pro.py   # ArcGIS Pro script tool
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -62,8 +61,7 @@ Escribir esas descripciones a mano para miles de polígonos es lento y poco cons
 
 ### Estructura del repositorio
 ```
-├── src/
-│   └── Actualizar_leyenda_ArcGIS_Pro.py   # herramienta de script de ArcGIS Pro
+├── Actualizar_leyenda_ArcGIS_Pro.py   # herramienta de script de ArcGIS Pro
 ├── requirements.txt
 ├── .gitignore
 └── README.md
