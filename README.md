@@ -31,7 +31,7 @@ Writing those descriptions by hand for thousands of polygons is slow and inconsi
 ### Requirements and usage
 - ArcGIS Pro (provides `arcpy`).
 - A file geodatabase containing the feature class to update, with the fields `CLASE`, `UClimatica`, `FPendiente` and `Observacio`, and the coded-value domains referenced in the script (for example `CLASE DE TIERRAS VALOR POTENCIAL`, `FORMAS DE LA PENDIENTE`, `SUBCLASE POR CLIMA`).
-- Add `src/Actualizar_leyenda_ArcGIS_Pro.py` as a script tool in a toolbox with two parameters: (0) geodatabase, (1) feature class (must be inside that geodatabase).
+- Add `Actualizar_leyenda_ArcGIS_Pro.py` as a script tool in a toolbox with two parameters: (0) geodatabase, (1) feature class (must be inside that geodatabase).
 - The feature class must **not** be open in another edit session while the tool runs.
 - Output: the `Observacio` field is filled for every record of the input feature class (the data is modified in place).
 
@@ -71,7 +71,7 @@ Escribir esas descripciones a mano para miles de polígonos es lento y poco cons
 ### Requisitos y uso
 - ArcGIS Pro (incluye `arcpy`).
 - Una GDB de archivos con la clase de entidad a actualizar, con los campos `CLASE`, `UClimatica`, `FPendiente` y `Observacio`, y los dominios de valores codificados que el script menciona (por ejemplo `CLASE DE TIERRAS VALOR POTENCIAL`, `FORMAS DE LA PENDIENTE`, `SUBCLASE POR CLIMA`).
-- Agregar `src/Actualizar_leyenda_ArcGIS_Pro.py` como herramienta de script en una toolbox con dos parámetros: (0) geodatabase, (1) clase de entidad (debe estar dentro de esa GDB).
+- Agregar `Actualizar_leyenda_ArcGIS_Pro.py` como herramienta de script en una toolbox con dos parámetros: (0) geodatabase, (1) clase de entidad (debe estar dentro de esa GDB).
 - La clase de entidad **no** debe estar en edición en otra sesión mientras corre la herramienta.
 - Resultado: el campo `Observacio` queda diligenciado en todos los registros de la clase de entidad de entrada (los datos se modifican directamente).
 
