@@ -30,8 +30,6 @@ warnings.filterwarnings('ignore')
 import arcpy
 import os
 import re
-
-
 import unicodedata
 import time
 
@@ -50,7 +48,6 @@ start_time = time.time()
 # Lista los campos del feature class
 fields = [field.name for field in arcpy.ListFields(feature_class_path)]
 fields_domains = [field.domain for field in arcpy.ListFields(feature_class_path)]
-
 
 #Se guardan los dominios de la GDB en un dict
 dominios = arcpy.da.ListDomains(gdb_path)
@@ -171,10 +168,7 @@ with arcpy.da.UpdateCursor(feature_class_path, fields) as cursor:
 				else:
 					continue
 		
-		# observacion_encoded = observacion.encode('utf-8')
 		row[pos_obs] = observacion
-		
-
 		cursor.updateRow(row)
 		
 edit.stopEditing(True)
@@ -182,8 +176,6 @@ end_time = time.time()
 
 execution_time = end_time - start_time
 horas_execution = execution_time/3600
-
-# print('El tiempo de ejecución fue de ' + str(execution_time) + ' segundos o ' + str(horas_execution))
 
 arcpy.AddMessage(u"\n\nFinalizado exitosamente!\n")
 arcpy.AddMessage(u"\n\nEl tiempo de ejecucion fue de {0} segundos.\n".format(execution_time))
