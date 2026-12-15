@@ -39,7 +39,6 @@ Writing those descriptions by hand for thousands of polygons is slow and inconsi
 The geodatabases are **not included**: they are restricted-use and/or very large. The expected inputs are described above and by the field and domain names that appear in the script.
 
 ### Notes
-- Developed for the Agrology Subdirectorate workflow.
 - Companion tool: AHT Agrology Field Automation, which fills the attribute fields from the map-unit symbol.
 - Author: **Juan José Toro Yepes** · juantoro31296@gmail.com
 
@@ -79,6 +78,5 @@ Escribir esas descripciones a mano para miles de polígonos es lento y poco cons
 Las geodatabases **no se incluyen**: son de uso restringido y/o muy pesadas. Las entradas esperadas están descritas arriba y en los nombres de campos y dominios que aparecen en el script.
 
 ### Notas
-- Desarrollada para el flujo de trabajo de la Subdirección de Agrología.
 - Herramienta complementaria: AHT Agrology Field Automation, que diligencia los campos de atributos a partir del símbolo de la unidad.
 - Autor: **Juan José Toro Yepes** · juantoro31296@gmail.com
